@@ -1,0 +1,7 @@
+body { margin: 0; background: #03060b; color: #d7e6f0; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 64px 24px; }
+h1 { color: #5fd4ff; font-weight: 600; letter-spacing: .02em; margin: 0 0 8px; }
+h2 { color: #9fdcff; font-size: 1.1em; margin-top: 2em; }
+.lead { color: #8aa4b6; margin-top: 0; }
+a { color: #5fd4ff; }
+li { margin: .4em 0; }
